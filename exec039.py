@@ -21,6 +21,7 @@ else:
 #Recursos Utilizados:
 #Funções: input(x1), print(x3)
 #Variáveis: atual, nascimento, resto, resto2
+#Operações: Subtração[-](x1)
 #Módulos: today()
 #Métodos: datetime
 #Classes: date
