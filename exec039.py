@@ -22,8 +22,8 @@ else:
 #Funções: input(x1), print(x3)
 #Variáveis: atual, nascimento, resto, resto2
 #Operações: Subtração[-](x1)
-#Módulos: today()
-#Métodos: datetime
+#Métodos: today()
+#Módulos: datetime
 #Classes: date
 #Atributos: year
 #Estruturas Condicionais: if(x1), elif(x1), else(x1)
