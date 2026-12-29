@@ -15,5 +15,6 @@ print(f'A Soma dos {valores} Valores é: {soma}')
 #Recursos Utilizados:
 #Funções: print(x1)
 #Variáveis: soma, valores, c
+#Operações: Adição[+](x1)
 #Estruturas de Repetição: for(x1)
     
