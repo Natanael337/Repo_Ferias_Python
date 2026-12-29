@@ -1,7 +1,7 @@
 '''
 Exercicío 53 - Crie um programa que leia uma frase qualquer e diga se ela é um palíndromo,
 desconsiderando os espaços.|
-"Curso em Vídeo" - 29/12/2026(
+"Curso em Vídeo" - 29/12/2026
 '''
 
 frase = input('Digite Qualquer Texto: ')
