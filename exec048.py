@@ -16,5 +16,6 @@ print(f'A Soma dos {valores} Valores é: {soma}')
 #Funções: print(x1)
 #Variáveis: soma, valores, c
 #Operações: Adição[+](x1)
+#Estruturas Condicionais: if(x1)
 #Estruturas de Repetição: for(x1)
     
