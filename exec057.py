@@ -1,7 +1,7 @@
 '''
 Exercicío 57 - Faça um programa que leia o sexo de uma pessoa, mas só aceite os valores M ou F. Caso o 
 valor digitado seja diferente desses dois, peça a digitação novamente até o usuário digitar um valor
-aceitável. |
+aceitável.|
 "Curso em Vídeo" - 30/12/2026
 '''
 
