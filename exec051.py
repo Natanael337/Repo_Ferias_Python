@@ -13,6 +13,6 @@ print('FIM!')
 
 #Recursos Utilizados:
 #Funções: input(x2), print(x2)
-#Variáveis: primeiro, razao, ultimo
+#Variáveis: primeiro, razao, ultimo, c
 #Operações: Adição[+](x1), Subtração[-](x1), Multiplicação[*](x1)
 #Estruturas de Repetição: for(x1)
