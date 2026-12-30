@@ -20,6 +20,7 @@ print(f'Ao Todo Foram Registrados {maioridade} Indivíduos Maiores de Idade e {m
 #Recursos Utilizados:
 #Funções: input(x1), print(x1), today(x1) 
 #Variáveis: maioridade, menoridade, atual, ano, idade
+#Operações: Adição[+](x1)
 #Módulos: datetime
 #Classes: date
 #Atributos: year
